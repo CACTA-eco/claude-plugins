@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "cacta",
+  "name": "cacta-prod",
   "owner": {
     "name": "Cacta",
     "url": "https://github.com/CACTA-eco"

@@ -18,7 +18,7 @@ Customize → Plugins → **+** → Add marketplace → Add from a repository �
 
 ```
 /plugin marketplace add CACTA-eco/claude-plugins
-/plugin install template-filler@cacta
+/plugin install template-filler@cacta-prod
 ```
 
 ## Plugins
