@@ -2,7 +2,10 @@
   "mcpServers": {
     "cacta": {
       "type": "http",
-      "url": "https://mcp.cacta.eco/nodal-db/mcp"
+      "url": "https://mcp.cacta.eco/nodal-db/mcp",
+      "oauth": {
+        "callbackPort": 8118
+      }
     }
   }
 }
